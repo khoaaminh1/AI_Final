@@ -1,0 +1,92 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#cfd8ea"/>
+      <stop offset="0.6" stop-color="#c8d2e4"/>
+      <stop offset="1" stop-color="#bcc8dd"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 300) rotate(90) scale(260 360)">
+      <stop stop-color="#f9eaf0" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#f9eaf0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="640" y1="180" x2="960" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f4d0c4"/>
+      <stop offset="0.55" stop-color="#d89c90"/>
+      <stop offset="1" stop-color="#b1766d"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#182238"/>
+      <stop offset="1" stop-color="#2f4067"/>
+    </linearGradient>
+    <filter id="blurSoft" x="0" y="0" width="1600" height="900" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <ellipse cx="760" cy="310" rx="380" ry="240" fill="url(#glow)"/>
+
+  <!-- shoulder silhouette -->
+  <path d="M400 860C470 690 620 600 780 600C930 600 1110 700 1190 860H400Z" fill="url(#dark)" opacity="0.9"/>
+
+  <!-- neck -->
+  <path d="M700 660C708 615 714 572 720 530H860C862 570 866 620 880 660C842 694 742 700 700 660Z" fill="url(#skin)"/>
+
+  <!-- face base -->
+  <ellipse cx="790" cy="400" rx="165" ry="215" fill="url(#skin)"/>
+
+  <!-- cheek shadow -->
+  <ellipse cx="840" cy="440" rx="70" ry="95" fill="#9f5f5a" opacity="0.2"/>
+
+  <!-- lips -->
+  <path d="M740 495C770 515 812 515 842 495" stroke="#874c4d" stroke-width="8" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- closed eyes -->
+  <path d="M700 380C730 360 760 360 790 380" stroke="#4e5470" stroke-width="8" stroke-linecap="round"/>
+  <path d="M790 380C820 360 850 360 880 380" stroke="#4e5470" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- mesh points -->
+  <g fill="#f5f9ff" opacity="0.85">
+    <circle cx="640" cy="300" r="5"/>
+    <circle cx="680" cy="330" r="4"/>
+    <circle cx="720" cy="350" r="4"/>
+    <circle cx="760" cy="360" r="4"/>
+    <circle cx="820" cy="360" r="4"/>
+    <circle cx="860" cy="340" r="4"/>
+    <circle cx="910" cy="320" r="5"/>
+    <circle cx="950" cy="350" r="4"/>
+    <circle cx="990" cy="390" r="4"/>
+    <circle cx="1015" cy="430" r="5"/>
+    <circle cx="1020" cy="470" r="4"/>
+    <circle cx="990" cy="510" r="4"/>
+    <circle cx="940" cy="540" r="4"/>
+    <circle cx="890" cy="560" r="4"/>
+    <circle cx="840" cy="575" r="4"/>
+    <circle cx="790" cy="585" r="4"/>
+    <circle cx="730" cy="572" r="4"/>
+    <circle cx="680" cy="550" r="4"/>
+    <circle cx="640" cy="520" r="4"/>
+    <circle cx="610" cy="470" r="5"/>
+    <circle cx="600" cy="430" r="4"/>
+    <circle cx="610" cy="380" r="4"/>
+  </g>
+
+  <!-- mesh lines -->
+  <g stroke="#eaf1ff" stroke-opacity="0.8" stroke-width="2">
+    <path d="M640 300L680 330L720 350L760 360L820 360L860 340L910 320"/>
+    <path d="M910 320L950 350L990 390L1015 430L1020 470L990 510L940 540L890 560L840 575L790 585"/>
+    <path d="M790 585L730 572L680 550L640 520L610 470L600 430L610 380L640 300"/>
+    <path d="M680 330L700 380L760 360"/>
+    <path d="M860 340L840 385L790 380"/>
+    <path d="M720 350L740 495L840 495L860 340"/>
+    <path d="M610 470L740 495"/>
+    <path d="M840 495L990 510"/>
+  </g>
+
+  <!-- decorative scanner lines -->
+  <g opacity="0.42" filter="url(#blurSoft)">
+    <path d="M1040 300C1180 300 1260 260 1450 200" stroke="#cfe2ff" stroke-width="5"/>
+    <path d="M1020 420C1180 430 1280 400 1460 350" stroke="#d6e7ff" stroke-width="5"/>
+    <path d="M980 540C1140 580 1270 570 1460 540" stroke="#dbe9ff" stroke-width="5"/>
+  </g>
+</svg>
